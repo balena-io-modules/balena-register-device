@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency @types/lodash to v4.17.28
+      hash: 7a266e109124400cbb0ac1283aa6a5cf3f4adcce
+      body: |
+        Update @types/lodash from 4.17.27 to 4.17.28
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.0.44
+  title: ""
+  date: 2026-12-05T01:08:55.032Z
+- commits:
     - subject: Update dependency balena-request to v14.2.4
       hash: 2c425f55b9329b945e7fb515363697dafd2b79e2
       body: |
