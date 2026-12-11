@@ -5,6 +5,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [5.0.0] - 2018-01-25
 
+## 9.0.45 - 2026-12-11
+
+* Update dependency uuid to v14 [balena-renovate[bot]]
+
 ## 9.0.44 - 2026-12-05
 
 * Update dependency @types/lodash to v4.17.28 [balena-renovate[bot]]

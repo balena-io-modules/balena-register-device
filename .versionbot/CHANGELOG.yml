@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency uuid to v14
+      hash: f687f181148364ba1c4e26fa297ba7c99d188e0d
+      body: |
+        Update uuid from 13.0.2 to 14.0.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.0.45
+  title: ""
+  date: 2026-12-11T22:11:22.498Z
+- commits:
     - subject: Update dependency @types/lodash to v4.17.28
       hash: 7a266e109124400cbb0ac1283aa6a5cf3f4adcce
       body: |
